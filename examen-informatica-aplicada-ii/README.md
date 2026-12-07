@@ -25,13 +25,13 @@ Sólo incluyen lo que se dio en 2026 (Portafolio Docente, pestaña Desarrollo, y
 |---|---|---|
 | L01 | Clasificar | ¿WMS, TMS o ERP? para 6 situaciones de empresas (banco de 12) |
 | L02 | Clasificar | Código de identificación para cada necesidad: EAN-13, Code 128 (GS1-128), QR o RFID (5 de 10) |
-| L03 | Clasificar | Sistema web privativo o de código abierto instalado en la empresa (6 de 10; Zoho, Sortly, inFlow, Odoo) |
+| L03 | Clasificar | Sistema web privativo o de código abierto instalado en la empresa (6 de 10, sin nombrar productos) |
 | L04 | Planilla | Leer la respuesta de la API del dólar (venta) y valorizar el stock en USD y en pesos con referencias |
 | L05 | Ordenar | Poner en orden los pasos de una aplicación Apps Script + Sheets + Telegram (5 escenarios) |
 | L06 | Clasificar | Leer el código de Apps Script que armó una IA: en qué línea se recibe, se guarda, se decide y se avisa (3 códigos) |
 | L07 | Clasificar | Diseñar la base de datos en Sheets: en qué hoja va cada dato (3 escenarios) |
 
-No se evalúa escribir código (en clase se hizo asistido por IA) ni fórmulas más allá de la multiplicación con referencias.
+No se pregunta por un WMS, TMS o ERP en particular (marcas o productos): solo conceptos generales de cada tipo de sistema. No se evalúa escribir código (en clase se hizo asistido por IA) ni fórmulas más allá de la multiplicación con referencias.
 La planilla corrige el **resultado** y además verifica que la fórmula **se actualice** si cambian los datos, así que escribir el número a mano no alcanza para el puntaje completo.
 En pantalla el estudiante ve qué filas acertó, pero no la respuesta correcta: esa sólo aparece en el PDF de corrección del docente.
 

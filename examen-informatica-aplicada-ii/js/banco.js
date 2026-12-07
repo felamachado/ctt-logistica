@@ -97,12 +97,12 @@
     ['Los datos de la empresa quedan guardados en los servidores del proveedor.', WEB],
     ['El proveedor se encarga de las actualizaciones y del mantenimiento del servidor.', WEB],
     ['Si la empresa deja de pagar, pierde el acceso al sistema.', WEB],
-    ['Zoho Inventory, como lo vimos en clase.', WEB],
-    ['Sortly o inFlow Inventory, que presentaron los grupos.', WEB],
+    ['Para usarlo alcanza con una computadora con internet y un usuario: no hay nada que instalar.', WEB],
+    ['El precio depende del plan contratado y de la cantidad de usuarios.', WEB],
     ['La empresa lo instala en un servidor propio y los datos quedan en la empresa.', OSS],
     ['Se puede adaptar o modificar el programa sin pagar licencia, porque su código está disponible.', OSS],
     ['La empresa necesita a alguien que lo instale, lo actualice y haga las copias de seguridad.', OSS],
-    ['Odoo en su versión de código abierto (Community), instalado en la empresa.', OSS]
+    ['Puede funcionar en la red interna de la empresa aunque se corte internet.', OSS]
   ];
   PRACTICAS.push({
     id: 'L03', grupo: 'conceptos', titulo: '¿Web privativo o código abierto local?', minutos: 5,
